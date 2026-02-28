@@ -1,9 +1,12 @@
 # Python Basics
 
-This repository contains my Python practice programs.
+This repository contains my Python learning journey.
 
-Topics covered:
+## Topics Covered
 - Variables
 - If-Else
 - Loops
 - Functions
+- Lists
+
+I am learning Python step by step as part of my AI journey.
